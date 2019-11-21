@@ -10,5 +10,5 @@ Then pull down the repo:
 2. `yarn install`
 3. `yarn start`
 
-To make content changes, edit Markdown files. You can add image files to the Sketch directory.
+To make content changes, edit Markdown files using your favorite editor, like [Visual studio code](https://code.visualstudio.com/download). You can add image files to the Sketch directory.
 
