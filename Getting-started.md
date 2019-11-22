@@ -8,7 +8,7 @@ Things to install:
 
 Then fork and clone down the repo:
 
-1. Click fork button
+1. Click fork button in the top-right of https://github.com/rh-uxd/openshift-storybook/
 2. `git clone https://github.com/YOUR-USERNAME/openshift-storybook.git`
 3. `git remote add upstream https://github.com/rh-uxd/openshift-storybook.git`
 4. `git fetch upstream`
