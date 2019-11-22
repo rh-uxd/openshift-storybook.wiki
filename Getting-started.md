@@ -22,7 +22,7 @@ Run the code locally:
 To make content changes, edit Markdown files using a text editor, like Visual Studio Code. You can add image files to the Sketch directory. Once done, commit them:
 
 1. `git add .`
-2. `git commit -m "What I'm changing"
+2. `git commit -m "What I'm changing"`
 3. `git push`
 4. Open a PR!
 
