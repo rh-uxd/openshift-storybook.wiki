@@ -10,9 +10,10 @@ Then fork and clone down the repo:
 
 1. Click fork button in the top-right of https://github.com/rh-uxd/openshift-storybook/
 2. `git clone https://github.com/YOUR-USERNAME/openshift-storybook.git`
-3. `git remote add upstream https://github.com/rh-uxd/openshift-storybook.git`
-4. `git fetch upstream`
-5. `git checkout -b myNewBranch upstream/master`
+3. `cd openshift-storybook`
+4. `git remote add upstream https://github.com/rh-uxd/openshift-storybook.git`
+5. `git fetch upstream`
+6. `git checkout -b myNewBranch upstream/master`
 
 Run the code locally:
 
