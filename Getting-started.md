@@ -6,10 +6,25 @@ Things to install:
 3. [Yarn](https://yarnpkg.com/lang/en/docs/install/#mac-stable) (this depends on `NodeJS` being installed first)
 4. [Visual Studio Code](https://code.visualstudio.com/download)
 
-Then pull down the repo:
-1. `git clone https://github.com/rh-uxd/openshift-storybook.git`
-2. `yarn install`
-3. `yarn start`
+Then fork and clone down the repo:
 
-To make content changes, edit Markdown files using a text editor, like Visual Studio Code. You can add image files to the Sketch directory.
+1. Click fork button
+2. `git clone https://github.com/YOUR-USERNAME/openshift-storybook.git`
+3. `git remote add upstream https://github.com/rh-uxd/openshift-storybook.git`
+4. `git fetch upstream`
+5. `git checkout -b myNewBranch upstream/master`
+
+Run the code locally:
+
+1. `yarn install`
+2. `yarn start`
+
+To make content changes, edit Markdown files using a text editor, like Visual Studio Code. You can add image files to the Sketch directory. Once done, commit them:
+
+1. `git add .`
+2. `git commit -m "What I'm changing"
+3. `git push`
+4. Open a PR!
+
+
 
